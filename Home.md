@@ -11,3 +11,9 @@ Queremos que nuestro robot dispare sus puños, pueda desplazarse y se le ilumine
 Encontramos el [modelo 3d](https://www.thingiverse.com/thing:4394364) que adaptaremos para poder meterle todos los componentes que creamos necesarios.
 
 # Primeros pasos
+
+Queríamos pensar el mecanismo para poder expulsar los puños y mover el robot, teniendo en cuenta el espacio con el que contamos dentro del robot. Se crearon unos bocetos pensando en lo factible hacerlo. Tomamos como referencia las pistolas de ventosas.
+
+![image](https://github.com/user-attachments/assets/9d7d454e-19ca-42f0-b50d-80947207843d)
+
+También quisimos ver [videos de referencia](https://www.youtube.com/watch?v=ZgezG_WKf_0) y hasta se ha llegado a comprar una para estudiar el mecanismo más de cerca:
