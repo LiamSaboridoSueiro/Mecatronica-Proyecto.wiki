@@ -1,4 +1,4 @@
-En esta Wiki estaremos escribiendo el progreso de nuestro proyecto! Aquí dejaremos un pequeño resumen de qué queremos hacer.
+En esta Wiki estaremos escribiendo el progreso de nuestro proyecto!
 
 # Introducción
 
