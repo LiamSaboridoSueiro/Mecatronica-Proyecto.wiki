@@ -1,4 +1,4 @@
-En esta Wiki estaremos escribiendo el progreso de nuestro proyecto!
+En esta página de la Wiki estaremos escribiendo el progreso de nuestro proyecto!
 
 # Introducción
 
@@ -17,3 +17,11 @@ Queríamos pensar el mecanismo para poder expulsar los puños y mover el robot, 
 ![image](https://github.com/user-attachments/assets/9d7d454e-19ca-42f0-b50d-80947207843d)
 
 También quisimos ver [videos de referencia](https://www.youtube.com/watch?v=ZgezG_WKf_0) y hasta se ha llegado a comprar una para estudiar el mecanismo más de cerca:
+
+![WhatsApp Image 2024-10-09 at 23 27 39](https://github.com/user-attachments/assets/c4e001f2-ffd6-474a-a2b2-5857b53859d7)
+
+![WhatsApp Image 2024-10-09 at 23 28 10](https://github.com/user-attachments/assets/a0f29740-05d9-4ab2-8317-509d41ea4eba)
+
+# Consiguiendo los componentes
+
+Para poder tener todos los materiales para nuestra idea, hemos bajado al laboratorio a por dos kits de arduino plus, battery shields y por amazon se han pedido unas esp32. También contamos con más componentes cada uno. En cuanto tengamos todos los materiales iremos probando el funcionamiento de todo.
