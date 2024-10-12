@@ -11,7 +11,9 @@ En esta página de la Wiki estaremos escribiendo el progreso de nuestro proyecto
 
 Nuestra idea es recrear el robot Kantam de la serie de Shin Chan, aquí dejamos un ejemplo
 
-![image](https://github.com/user-attachments/assets/7bf0731e-1f0b-4644-b036-f476386f6a01)
+<p align="center">
+    <img src="https://github.com/user-attachments/assets/7bf0731e-1f0b-4644-b036-f476386f6a01" alt="Boceto" width="800">
+</p>
 
 Queremos que nuestro robot dispare sus puños, pueda desplazarse y se le iluminen los ojos, probablemente añadamos más cosas, pero de momento esta es la idea principal.
 
@@ -21,18 +23,48 @@ Encontramos el [modelo 3d](https://www.thingiverse.com/thing:4394364) que adapta
 
 Queríamos pensar el mecanismo para poder expulsar los puños y mover el robot, teniendo en cuenta el espacio con el que contamos dentro del robot. Se crearon unos bocetos pensando en lo factible hacerlo. Tomamos como referencia las pistolas de ventosas.
 
-![image](https://github.com/user-attachments/assets/9d7d454e-19ca-42f0-b50d-80947207843d)
+<p align="center">
+    <img src="https://github.com/user-attachments/assets/9d7d454e-19ca-42f0-b50d-80947207843d" alt="Boceto" width="400">
+</p>
 
 También quisimos ver [videos de referencia](https://www.youtube.com/watch?v=ZgezG_WKf_0) y hasta se ha llegado a comprar una para estudiar el mecanismo más de cerca:
 
-![WhatsApp Image 2024-10-09 at 23 27 39](https://github.com/user-attachments/assets/c4e001f2-ffd6-474a-a2b2-5857b53859d7)
+<div style="display: flex; justify-content: center; gap: 10px;">
+    <img src="https://github.com/user-attachments/assets/c4e001f2-ffd6-474a-a2b2-5857b53859d7" alt="Imagen 1" width="600">
+    <img src="https://github.com/user-attachments/assets/a0f29740-05d9-4ab2-8317-509d41ea4eba" alt="Imagen 2" width="550">
+</div>
 
-![WhatsApp Image 2024-10-09 at 23 28 10](https://github.com/user-attachments/assets/a0f29740-05d9-4ab2-8317-509d41ea4eba)
+Con estas cosas miradas llegamos a una idea final que será la que probemos próximamente:
+
+<div style="display: flex; justify-content: center; gap: 10px;">
+    <img src="https://github.com/user-attachments/assets/2156acd7-03e2-45ad-a68d-be6859bdf76b" alt="Imagen 1" width="400">
+    <img src="https://github.com/user-attachments/assets/b321b277-1ffb-4e3d-b20c-eccf355a4802" alt="Imagen 2" width="400">
+</div>
 
 # Consiguiendo los componentes
 
 Para poder tener todos los materiales para nuestra idea, hemos bajado al laboratorio a por dos kits de arduino plus, battery shields y por amazon se han pedido unas esp32. También contamos con más componentes cada uno. En cuanto tengamos todos los materiales iremos probando el funcionamiento de todo.
 
+<p align="center">
+    <img src="https://github.com/user-attachments/assets/38f62a53-42a2-4430-b214-ca35336158fd" alt="Boceto" width="500">
+</p>
+
+<p align="center">
+    <img src="https://github.com/user-attachments/assets/5a52d069-71f4-463c-b408-916bef6d7459" alt="Boceto" width="500">
+</p>
+
 # Preparando el entorno de desarrollo
 
-Estuvimos investigando en distintos lugares para averiguar si era posible 
+Estuvimos investigando en distintos páginas y vídeos para averiguar si era posible programar la esp32 desde Visual Studio Code, encontramos que la extensión [PlataformIO IDE](https://docs.platformio.org/en/latest/integration/ide/vscode.html?utm_source=vscode&utm_medium=walkthrough&utm_campaign=get-started) nos dejaba hacer esto. Se nos complicó un poquito (unos más que a otros) la instalación del mismo porque tiene muchas dependencias. Algunos enlaces que hemos consultado y que pueden resultar de utilidad son:
+
+1. [Getting Started with ESP32 - Step-By-Step Tutorial](https://www.youtube.com/watch?v=tc3Qnf79Ny8&t=457s)
+2. [Standard Toolchain Setup for Linux and macOS](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started/linux-macos-setup.html#standard-toolchain-setup-for-linux-and-macos)
+3. [Adding User to dialout or uucp on Linux](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started/establish-serial-connection.html#adding-user-to-dialout-or-uucp-on-linux)
+4. [Install Python Interpreter](https://docs.platformio.org/en/latest/faq/install-python.html#install-python-interpreter)
+5. [Programming an ESP32 using VS Code](https://www.reddit.com/r/esp32/comments/1arkw26/programming_an_esp32_using_vs_code/)
+6. [PlatformIO IDE for VSCode](https://docs.platformio.org/en/latest/integration/ide/vscode.html?utm_source=vscode&utm_medium=walkthrough&utm_campaign=get-started)
+7. [platform-espressif32](https://github.com/platformio/platform-espressif32)
+
+También nos ayudó reiniciar Visual Studio.
+
+Hemos usado [este código de prueba](https://github.com/LiamSaboridoSueiro/Mecatronica-Proyecto/tree/main/Test_code_esp32/Esp32-Hello-World), que está subido al repo, para comprobar su funcionamiento.
