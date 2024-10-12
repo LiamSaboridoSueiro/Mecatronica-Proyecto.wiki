@@ -1,5 +1,12 @@
 En esta página de la Wiki estaremos escribiendo el progreso de nuestro proyecto!
 
+# Índice del Proyecto de Robot Kantam
+
+1. [Introducción](#introducción)
+2. [Primeros pasos](#primeros-pasos)
+3. [Consiguiendo los componentes](#consiguiendo-los-componentes)
+4. [Preparando el entorno de desarrollo](#preparando-el-entorno-de-desarrollo)
+
 # Introducción
 
 Nuestra idea es recrear el robot Kantam de la serie de Shin Chan, aquí dejamos un ejemplo
@@ -25,3 +32,7 @@ También quisimos ver [videos de referencia](https://www.youtube.com/watch?v=Zge
 # Consiguiendo los componentes
 
 Para poder tener todos los materiales para nuestra idea, hemos bajado al laboratorio a por dos kits de arduino plus, battery shields y por amazon se han pedido unas esp32. También contamos con más componentes cada uno. En cuanto tengamos todos los materiales iremos probando el funcionamiento de todo.
+
+# Preparando el entorno de desarrollo
+
+Estuvimos investigando en distintos lugares para averiguar si era posible 
