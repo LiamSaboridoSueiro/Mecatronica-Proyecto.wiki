@@ -73,7 +73,7 @@ Hemos usado [este código de prueba](https://github.com/LiamSaboridoSueiro/Mecat
 
 Estos días hemos estado investigando cómo poner en funcionamiento los servos y el motor (que nos vienen en un kit de arduino que nos dieron en el laboratorio) para comprobar la compatibilidad de los componentes. A parte de esto queríamos ver cuál era el mínimo número de elementos necesarios para que funcionara el robot sin tener que ocupar mucho espacio.
 
-Aquí tenemos el circuito que hemos usado para los motores:
+Aquí tenemos el circuito que hemos usado para los motores y el servo:
 
 <p align="center">
     <img src="https://github.com/user-attachments/assets/9640abe4-b203-43eb-b641-7b7c71706144" alt="Boceto" width="800">
