@@ -6,6 +6,7 @@ En esta página de la Wiki estaremos escribiendo el progreso de nuestro proyecto
 2. [Primeros pasos](#primeros-pasos)
 3. [Consiguiendo los componentes](#consiguiendo-los-componentes)
 4. [Preparando el entorno de desarrollo](#preparando-el-entorno-de-desarrollo)
+5. [Probando componentes](#probando-componentes)
 
 # Introducción
 
