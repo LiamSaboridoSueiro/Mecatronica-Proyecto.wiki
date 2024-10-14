@@ -68,3 +68,17 @@ Estuvimos investigando en distintos páginas y vídeos para averiguar si era pos
 También nos ayudó reiniciar Visual Studio.
 
 Hemos usado [este código de prueba](https://github.com/LiamSaboridoSueiro/Mecatronica-Proyecto/tree/main/Test_code_esp32/Esp32-Hello-World), que está subido al repo, para comprobar su funcionamiento.
+
+# Probando componentes
+
+Estos días hemos estado investigando cómo poner en funcionamiento los servos y el motor (que nos vienen en un kit de arduino que nos dieron en el laboratorio) para comprobar la compatibilidad de los componentes. A parte de esto queríamos ver cuál era el mínimo número de elementos necesarios para que funcionara el robot sin tener que ocupar mucho espacio.
+
+Aquí tenemos el circuito que hemos usado para los motores:
+
+<p align="center">
+    <img src="https://github.com/user-attachments/assets/9640abe4-b203-43eb-b641-7b7c71706144" alt="Boceto" width="800">
+</p>
+
+Más adelante subiremos videos de las pruebas que estuvimos haciendo.
+
+Como apunte extra las librerías necesarias para el funcionamiento de estos componentes usando PlataformIO IDE se descargan a través de la propia extensión
