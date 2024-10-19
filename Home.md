@@ -74,7 +74,7 @@ Hemos usado [este código de prueba](https://github.com/LiamSaboridoSueiro/Mecat
 
 Estos días hemos estado investigando cómo poner en funcionamiento los servos y el motor (que nos vienen en un kit de arduino que nos dieron en el laboratorio) para comprobar la compatibilidad de los componentes. A parte de esto queríamos ver cuál era el mínimo número de elementos necesarios para que funcionara el robot sin tener que ocupar mucho espacio.
 
-Aquí tenemos el circuito que hemos usado para los motores y el servo:
+Aquí tenemos el circuito que hemos usado para un motor:
 
 <p align="center">
     <img src="https://github.com/user-attachments/assets/9640abe4-b203-43eb-b641-7b7c71706144" alt="Boceto" width="800">
@@ -83,3 +83,23 @@ Aquí tenemos el circuito que hemos usado para los motores y el servo:
 Más adelante subiremos videos de las pruebas que estuvimos haciendo.
 
 Como apunte extra las librerías necesarias para el funcionamiento de estos componentes usando PlataformIO IDE se descargan a través de la propia extensión
+
+# Control del robot
+
+Estuvimos pensando en cómo controlar el robot porque hay varias opciones para hacerlo. Barajamos entre una aplicación móvil (bluetooth o wifi) o manejarlo con un mando bluetooth. Buscando código por internet se nos hizo más fácil controlarlo con un mando porque podemos añadir más funcionalidades de manera intuitiva, a parte de que quedaría más como un robot de juguete.
+
+Nos costó un poco poder controlar los dos motores a la vez porque el cableado es mucho y te puedes perder fácilmente. Después de rehacerlo 5 veces, por lo menos, conseguimos que fueran los dos motores a la vez. Lo hicimos con el controlador L2930D porque era el controlador más pequeño del que disponíamos (tenemos que ahorrar todo el espacio que podamos).
+
+Al final estuvimos unos cuantos días entre motores y mando, pero consiguimos que funionase. Aquí dejamos su funcioanmiento:
+
+https://github.com/user-attachments/assets/70397a37-ff6c-4f93-afae-401b5983fd17
+
+Le añadimos una pila de 9v para que tuviera más potencia el circuito, aunque todavía tenemos que ver cómo vamos a gestionar las baterías dentro del robot. Queremos que se parezca lo máximo posible a la serie, pero que funcione bien y entre todo. Esta es la disposición de las baterías en la serie:
+
+<p align="center">
+    <img src="https://github.com/user-attachments/assets/88a39aa0-2c75-4b72-8473-7becf2b2cd09" alt="shinchan_kantam_pila1" width="800">
+</p>
+
+<p align="center">
+    <img src="https://github.com/user-attachments/assets/00deb407-57b5-4b34-b04e-56c68830f632" alt="shinchan_kantam_pila2" width="800">
+</p>
