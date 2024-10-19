@@ -88,6 +88,33 @@ Como apunte extra las librerías necesarias para el funcionamiento de estos comp
 
 Estuvimos pensando en cómo controlar el robot porque hay varias opciones para hacerlo. Barajamos entre una aplicación móvil (bluetooth o wifi) o manejarlo con un mando bluetooth. Buscando código por internet se nos hizo más fácil controlarlo con un mando porque podemos añadir más funcionalidades de manera intuitiva, a parte de que quedaría más como un robot de juguete.
 
+Para conectar el mando de PS4 (o cualquiera de los que acepte la librería que uses) a la ESP32 mediante Bluetooth, usamos la librería [BluePad32](https://github.com/ricardoquesada/bluepad32).
+
+Pasos para realizar la configuración
+
+1. **Instalación de librerías y configuración**:
+    - Instalar los gestores de placas para **ESP32** y **BluePad32** en el **Arduino IDE**.
+    - Agregar las URLs en las preferencias del IDE para tener acceso a estas librerías.
+    - Instalar las placas: **ESP32 de Expressive Systems** y **BluePad32**.
+
+2. **Elegir la placa**:
+    - Seleccionar la placa correcta desde el menú de la ESP32, como la **DOIT ESP32 Devkit V1**.
+
+3. **Subir el código de ejemplo**:
+    - Utilizar un sketch de ejemplo de **BluePad32** para conectar el controlador.
+    - El código tiene tres secciones clave:
+        - **dump gamepad**: Muestra en el monitor serie los botones del controlador y sus valores.
+        - **process gamepad**: Aquí es donde se puede agregar el código para activar componentes, como motores o LEDs.
+        - **setup**: Definir los pines del ESP32 y conectar elementos como servos o LEDs.
+
+4. **Probar y mapear los botones**:
+    - Conectar el controlador y abrir el monitor serie para ver los valores que se generan al presionar los botones.
+    - Anotar los valores específicos de los botones, joysticks, etc., para asignarlos a las funciones de tu proyecto.
+
+5. **Control de componentes**:
+    - Asignar cada botón o joystick del controlador a una acción en el ESP32, como encender un LED o mover un servo.
+    - Hacer pruebas para verificar que el controlador y la ESP32 interactúan correctamente.
+
 Nos costó un poco poder controlar los dos motores a la vez porque el cableado es mucho y te puedes perder fácilmente. Después de rehacerlo 5 veces, por lo menos, conseguimos que fueran los dos motores a la vez. Lo hicimos con el controlador L2930D porque era el controlador más pequeño del que disponíamos (tenemos que ahorrar todo el espacio que podamos).
 
 Al final estuvimos unos cuantos días entre motores y mando, pero consiguimos que funionase. Aquí dejamos su funcioanmiento:
