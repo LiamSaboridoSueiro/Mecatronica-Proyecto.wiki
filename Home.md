@@ -130,3 +130,18 @@ Le añadimos una pila de 9v para que tuviera más potencia el circuito, aunque t
 <p align="center">
     <img src="https://github.com/user-attachments/assets/00deb407-57b5-4b34-b04e-56c68830f632" alt="shinchan_kantam_pila2" width="800">
 </p>
+
+# Investigación sobre ruedas
+
+Los últimos días estuvimos mirando cómo incorporaríamos las ruedas al robot Kantam, ya que tenemos un espacio reducido. Siempre tuvimos en mente que fueran unas rudas de oruga (tipo tanque) que son las más estables siendo ruedas pequeñas. No sabíamos si queríamos impirmir también la base de las ruedas o comprar la goma, estuvimos mirando estos diseños en thingverse:
+* [PrintBot Rhino de bq](https://www.thingiverse.com/thing:288663)
+* [MR6 - Mini Prototyping Tank Robot de timmiclark](https://www.thingiverse.com/thing:2753227) este fue el primero que vimos con cadenas impresas
+* [Rover platform de nahueltaibo](https://www.thingiverse.com/thing:2527319) con solo dos ejes con lado y con cadenas para imprimir
+* [Modular Rover Tracks de nahueltaibo](https://www.thingiverse.com/thing:2804287) con un solo motor
+
+Nos quedan estas cosas por hacer:
+* adaptar diseño 3d a nuestro robot
+* empezar a modificar diseño 3d
+* buscar piezas
+* comprar piezas
+* comprobar voltaje para esp, motores y servos
