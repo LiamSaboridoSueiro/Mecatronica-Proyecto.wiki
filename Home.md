@@ -145,3 +145,18 @@ Nos quedan estas cosas por hacer:
 * buscar piezas
 * comprar piezas
 * comprobar voltaje para esp, motores y servos
+
+## Primera idea sobre las ruedas
+
+Nuestra idea principal consiste en incorporar dos orugas en cada pierna, posicionadas debajo del zapato sobre una plataforma que tenga una superficie ligeramente mayor que la del zapato. Esto ayudará a mantener el equilibrio y mejorar la estabilidad, compensando el centro de gravedad.
+
+Aquí se muestra un primer boceto del diseño del zapato con la oruga debajo:
+
+![WhatsApp Image 2024-11-02 at 10 59 23](https://github.com/user-attachments/assets/6573e8b7-41fe-4826-b994-72c9f7dbefe3)
+
+Para simplificar el sistema y reducir el número de componentes, planeamos usar un solo motor por pierna. La transmisión de movimiento se logra mediante un eje compartido entre las orugas de cada lado, lo cual permite que ambas se muevan en sincronía sin necesidad de motores adicionales.
+
+A continuación, un esquema de la disposición de las orugas y el motor:
+
+![WhatsApp Image 2024-11-02 at 11 04 49](https://github.com/user-attachments/assets/c4fba517-e113-4a09-a667-c5fb99b6d901)
+
