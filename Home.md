@@ -7,10 +7,11 @@ En esta página de la Wiki estaremos escribiendo el progreso de nuestro proyecto
 3. [Consiguiendo los componentes](#consiguiendo-los-componentes)
 4. [Preparando el entorno de desarrollo](#preparando-el-entorno-de-desarrollo)
 5. [Probando componentes](#probando-componentes)
-6. [Control del robot](control-del-robot)
-7. [Servos para control del robot](servos-para-control-del-robot)
-8. [Avances con el modelado 3D](avances-con-el-modelado-3d)
-9. [Ideas sobre las ruedas](ideas-sobre-las-ruedas)
+6. [Control del robot](#control-del-robot)
+7. [Investigación sobre ruedas](#investigación-sobre-ruedas)
+7. [Servos para control del robot](#servos-para-control-del-robot)
+8. [Avances con el modelado 3D](#avances-con-el-modelado-3d)
+9. [Ideas sobre las ruedas](#ideas-sobre-las-ruedas)
 
 # Introducción
 
