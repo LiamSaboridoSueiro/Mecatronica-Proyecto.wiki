@@ -8,7 +8,7 @@ En esta página de la Wiki estaremos escribiendo el progreso de nuestro proyecto
 4. [Preparando el entorno de desarrollo](#preparando-el-entorno-de-desarrollo)
 5. [Probando componentes](#probando-componentes)
 6. [Control del robot](control-del-robot)
-7. [Servos para contorl del robot](servos-para-contorl-del-robot)
+7. [Servos para control del robot](servos-para-control-del-robot)
 8. [Avances con el modelado 3D](avances-con-el-modelado-3d)
 9. [Ideas sobre las ruedas](ideas-sobre-las-ruedas)
 
@@ -150,7 +150,7 @@ Nos quedan estas cosas por hacer:
 * comprar piezas
 * comprobar voltaje para esp, motores y servos
 
-# Servos para contorl del robot
+# Servos para control del robot
 
 La última vez que estuvimos haciendo el sistema de movimiento del robot solo añadimos los motores con control del mando, pero ahora hemos probado los servos.
 
