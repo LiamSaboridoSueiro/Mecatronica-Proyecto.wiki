@@ -7,6 +7,10 @@ En esta página de la Wiki estaremos escribiendo el progreso de nuestro proyecto
 3. [Consiguiendo los componentes](#consiguiendo-los-componentes)
 4. [Preparando el entorno de desarrollo](#preparando-el-entorno-de-desarrollo)
 5. [Probando componentes](#probando-componentes)
+6. [Control del robot](control-del-robot)
+7. [Servos para contorl del robot](servos-para-contorl-del-robot)
+8. [Avances con el modelado 3D](avances-con-el-modelado-3d)
+9. [Ideas sobre las ruedas](ideas-sobre-las-ruedas)
 
 # Introducción
 
@@ -146,17 +150,38 @@ Nos quedan estas cosas por hacer:
 * comprar piezas
 * comprobar voltaje para esp, motores y servos
 
-## Primera idea sobre las ruedas
+# Servos para contorl del robot
 
-Nuestra idea principal consiste en incorporar dos orugas en cada pierna, posicionadas debajo del zapato sobre una plataforma que tenga una superficie ligeramente mayor que la del zapato. Esto ayudará a mantener el equilibrio y mejorar la estabilidad, compensando el centro de gravedad.
+La última vez que estuvimos haciendo el sistema de movimiento del robot solo añadimos los motores con control del mando, pero ahora hemos probado los servos.
+
+Nuestra idea con los servos era que sirvieran para el sistema de gatillo del brazo, por lo que solo necesitamos que se mueva un cacho por un botón.
+
+Adjuntataré videos próximamente que se nos olvidó grabarlo.
+
+# Avances con el modelado 3D
+
+Como queríamos empezar a imrpirmir y comprobar los tamaños, cómo encajarían las cosas, etc. Nos metimos de lleno a modificarlo los modelados. Intentamos pasar los modelos a FreeCAD, pero se nos hizo más dificil trabajar con ellos en blender, que al haber tenido una asinatura entera con blender estábamos más familiarizados.
+
+El primer paso fue vaciarlos, que también fue una pelea para hacerlo con la forma del modelo. Al final pudimos vaciar exitósamente todas las piezas. Todavía estamos trabajando en cómo implimentar el mecanismo del gatillo disparador para el puño, tenemos que imprimir y hacer pruebas a ver qué funciona.
+
+Con las piernas igual, tenemos varias ideas ya que queremos mantenernos lo más fiel posible al modelo original, teniendo en cuanta que tiene que ser mucho más grande porque no podemos hacer piezas a medida.
+
+# Ideas sobre las ruedas
+
+Una de las ideas consiste en incorporar dos orugas en cada pierna, posicionadas debajo del zapato sobre una plataforma que tenga una superficie ligeramente mayor que la del zapato. Esto ayudará a mantener el equilibrio y mejorar la estabilidad, compensando el centro de gravedad.
 
 Aquí se muestra un primer boceto del diseño del zapato con la oruga debajo:
 
-![WhatsApp Image 2024-11-02 at 10 59 23](https://github.com/user-attachments/assets/6573e8b7-41fe-4826-b994-72c9f7dbefe3)
+<p align="center">
+    <img src="https://github.com/user-attachments/assets/2fb8124d-4d48-4a20-a518-8074b2d0a276" alt="foto1" width="500">
+</p>
 
 Para simplificar el sistema y reducir el número de componentes, planeamos usar un solo motor por pierna. La transmisión de movimiento se logra mediante un eje compartido entre las orugas de cada lado, lo cual permite que ambas se muevan en sincronía sin necesidad de motores adicionales.
 
 A continuación, un esquema de la disposición de las orugas y el motor:
 
-![WhatsApp Image 2024-11-02 at 11 04 49](https://github.com/user-attachments/assets/c4fba517-e113-4a09-a667-c5fb99b6d901)
+<p align="center">
+    <img src="https://github.com/user-attachments/assets/4e299e62-0bee-4126-8cc8-251f5d378536" alt="foto2" width="500">
+</p>
 
+Otra idea es usar el zapato como cubierta, aunque quede más grande el pie, pero que no se vea el sistema de dentro.
