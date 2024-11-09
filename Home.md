@@ -12,6 +12,7 @@ En esta página de la Wiki estaremos escribiendo el progreso de nuestro proyecto
 7. [Servos para control del robot](#servos-para-control-del-robot)
 8. [Avances con el modelado 3D](#avances-con-el-modelado-3d)
 9. [Ideas sobre las ruedas](#ideas-sobre-las-ruedas)
+10. [Avances sobre modelado 3D](#avances-sobre-modelado-3d)
 
 # Introducción
 
@@ -186,3 +187,23 @@ A continuación, un esquema de la disposición de las orugas y el motor:
 </p>
 
 Otra idea es usar el zapato como cubierta, aunque quede más grande el pie, pero que no se vea el sistema de dentro.
+
+# Avances sobre modelado 3D
+
+Links de consulta de modelados 3d:
+https://grabcad.com/library/esp32-38pin-development-board-wifi-bluetooth-ultra-low-power-consumption-dual-core-1
+https://grabcad.com/library/protoboard-400-pts-1
+
+Para el mecanismo del brazo usar el mecanismo de boli de click:
+https://www.cgtrader.com/3d-print-models/hobby-diy/mechanical-parts/click-pen-mechanism-10-mm-diameter
+https://www.printables.com/model/71100-mechanical-switch-fidget-click?lang=en
+https://www.printables.com/model/695673-ballpoint-pens-click-mechanism-latch-mechanism-v3?lang=en
+https://www.youtube.com/watch?app=desktop&v=VA7UGVCpcFk&ab_channel=Coffreedom
+https://www.youtube.com/watch?v=4wRKmcWXEkw&ab_channel=Slant3D
+https://www.thingiverse.com/thing:4737545/files
+https://www.thingiverse.com/thing:2815343/files
+https://cults3d.com/en/3d-model/tool/latching-lock-for-micro-servo-sg90-9g
+https://www.printables.com/model/273742-push-latch-mechanism
+https://www.printables.com/model/567323-push-push-latch-actuator-aka-strike?lang=en
+https://cults3d.com/es/modelo-3d/herramientas/payload-release-system?srsltid=AfmBOorPBW1EGLwreJojFDi3BMSgk-mSJnxIo5zzoF-84ucnOPiiYChf
+https://cults3d.com/es/modelo-3d/variado/ratchet-and-pawl-compliant-mechanism
