@@ -170,23 +170,9 @@ Con las piernas igual, tenemos varias ideas ya que queremos mantenernos lo más 
 
 # Ideas sobre las ruedas
 
-Una de las ideas consiste en incorporar dos orugas en cada pierna, posicionadas debajo del zapato sobre una plataforma que tenga una superficie ligeramente mayor que la del zapato. Esto ayudará a mantener el equilibrio y mejorar la estabilidad, compensando el centro de gravedad.
+La idea es usar el zapato como cubierta, aunque quede más grande el pie, pero que no se vea el sistema de dentro.
 
-Aquí se muestra un primer boceto del diseño del zapato con la oruga debajo:
-
-<p align="center">
-    <img src="https://github.com/user-attachments/assets/2fb8124d-4d48-4a20-a518-8074b2d0a276" alt="foto1" width="500">
-</p>
-
-Para simplificar el sistema y reducir el número de componentes, planeamos usar un solo motor por pierna. La transmisión de movimiento se logra mediante un eje compartido entre las orugas de cada lado, lo cual permite que ambas se muevan en sincronía sin necesidad de motores adicionales.
-
-A continuación, un esquema de la disposición de las orugas y el motor:
-
-<p align="center">
-    <img src="https://github.com/user-attachments/assets/4e299e62-0bee-4126-8cc8-251f5d378536" alt="foto2" width="500">
-</p>
-
-Otra idea es usar el zapato como cubierta, aunque quede más grande el pie, pero que no se vea el sistema de dentro.
+(más fotos adelante)
 
 # Avances sobre modelado 3D
 
@@ -207,3 +193,7 @@ https://www.printables.com/model/273742-push-latch-mechanism
 https://www.printables.com/model/567323-push-push-latch-actuator-aka-strike?lang=en
 https://cults3d.com/es/modelo-3d/herramientas/payload-release-system?srsltid=AfmBOorPBW1EGLwreJojFDi3BMSgk-mSJnxIo5zzoF-84ucnOPiiYChf
 https://cults3d.com/es/modelo-3d/variado/ratchet-and-pawl-compliant-mechanism
+
+# Avances modelado 3D
+
+Estuvimos varias semanas imprimiendo en 3D y testeando modelos. Ya tenemos casi todo el robot completado, nos falta el brazo. Iremos subiendo cosas del avance.
