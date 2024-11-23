@@ -235,7 +235,14 @@ https://github.com/user-attachments/assets/b87dae3d-d6b6-42d4-8f91-a70c405ab8da
 
 https://github.com/user-attachments/assets/165a3f0f-5a6f-487e-b868-c03cfbafd427
 
-También hicimos pruebas ya con el motor montado.
+También hicimos pruebas con las ruedas montadas
+
+<div style="display: flex; justify-content: center; gap: 10px;">
+    <img src="https://github.com/user-attachments/assets/3aa21b2a-3ef5-4edd-83de-664d1f5bd4db" alt="pruebas del destrozo 1" width="300">
+    <img src="https://github.com/user-attachments/assets/90277692-8a13-48c9-a143-57ed0a2eaf58" alt="pruebas del destrozo 2" width="300">
+</div>
+
+Durante todo el proceso siempre hemos tenido muchas cosas sobre la mesa...
 
 # Ideas para el mecanismo del brazo
 
@@ -264,6 +271,10 @@ Así llegamos al quinto modelo del brazo, que casi es el final, pero nos dimos c
 </p>
 
 En esta imagen se puede apreciar el problema que comentamos de que era demasiado endeble el trozo de plástico en el que se aguantaba la fuerza del muelle.
+
+En el siguiente video ponemos a prueba la fuerza necesaria para que el servo empuje la pestañita del palo del puño.
+
+https://github.com/user-attachments/assets/4fcbcc78-40a0-4438-a755-6147a35970b9
 
 # Pintando el robot
 
