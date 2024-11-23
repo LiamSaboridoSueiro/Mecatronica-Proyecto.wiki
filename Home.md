@@ -276,6 +276,8 @@ En el siguiente video ponemos a prueba la fuerza necesaria para que el servo emp
 
 https://github.com/user-attachments/assets/4fcbcc78-40a0-4438-a755-6147a35970b9
 
+Este video fue antes de añadir grasa (que tenía por casa para mecanismos) a la parte del brazo donde se aguantaba la pestaña del palo del brazo y a las ruedas, de esta forma el pla no se desgasta tan rápido y va mucho más fluido.
+
 # Pintando el robot
 
 Desde el principio teníamos pensado pintar el robot de los colores originales, para que quedase más fiel y no teníamos pensado que tardase mucho en hacerse. Casi no lo hacemos pero decidimos que merecía la pena ya que habíamos impreso todo.
