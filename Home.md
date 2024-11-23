@@ -9,10 +9,12 @@ En esta página de la Wiki estaremos escribiendo el progreso de nuestro proyecto
 5. [Probando componentes](#probando-componentes)
 6. [Control del robot](#control-del-robot)
 7. [Investigación sobre ruedas](#investigación-sobre-ruedas)
-7. [Servos para control del robot](#servos-para-control-del-robot)
-8. [Avances con el modelado 3D](#avances-con-el-modelado-3d)
-9. [Ideas sobre las ruedas](#ideas-sobre-las-ruedas)
-10. [Avances sobre modelado 3D](#avances-sobre-modelado-3d)
+8. [Servos para control del robot](#servos-para-control-del-robot)
+9. [Avances con el modelado 3D](#avances-con-el-modelado-3d)
+10. [Ideas sobre las ruedas](#ideas-sobre-las-ruedas)
+11. [Más avances sobre modelado 3D y mecanismos](#más-avances-sobre-modelado-3d-y-mecanismos)
+12. [Avances montaje del robot](#avances-montaje-del-robot)
+1. [Ideas para el mecanismo del brazo](#ideas-para-el-mecanismo-del-brazo)
 
 # Introducción
 
@@ -170,30 +172,87 @@ Con las piernas igual, tenemos varias ideas ya que queremos mantenernos lo más 
 
 # Ideas sobre las ruedas
 
-La idea es usar el zapato como cubierta, aunque quede más grande el pie, pero que no se vea el sistema de dentro.
+La idea que se tuvo al principio fue usar el zapato como cubierta. Esto hace que quede más grande el pie de lo que debería, pero que no se vea el sistema de dentro y pueda parecerse lo máximo posible al robot original. Después de encontrar el modelo de ruedas de oruga con un solo motor tuvimos completamente claro como debía ser el diseño final de la pierna.
 
-(más fotos adelante)
+<p align="center">
+    <img src="https://github.com/user-attachments/assets/5d1dc794-5ade-428e-8765-5d0215da4c8d" alt="idea_rueda" width="500">
+</p>
 
-# Avances sobre modelado 3D
+# Más avances sobre modelado 3D y mecanismos
 
 Links de consulta de modelados 3d:
-https://grabcad.com/library/esp32-38pin-development-board-wifi-bluetooth-ultra-low-power-consumption-dual-core-1
-https://grabcad.com/library/protoboard-400-pts-1
+* [ESP32 38Pin Development Board WiFi+Bluetooth Ultra-Low Power Consumption Dual Core](https://grabcad.com/library/esp32-38pin-development-board-wifi-bluetooth-ultra-low-power-consumption-dual-core-1)
+* [Protoboard 400 Pts](https://grabcad.com/library/protoboard-400-pts-1)
+* [Servo Mount by AlexGale](https://www.thingiverse.com/thing:1679838)
+
+Estos modelados los hemos usado para a la hora de modelar poder tener en cuenta los tamaños de los componentes. De esta manera no hemos tenido que estar tomando medidas y trabajando con medidas para pruebas.
 
 Para el mecanismo del brazo usar el mecanismo de boli de click:
-https://www.cgtrader.com/3d-print-models/hobby-diy/mechanical-parts/click-pen-mechanism-10-mm-diameter
-https://www.printables.com/model/71100-mechanical-switch-fidget-click?lang=en
-https://www.printables.com/model/695673-ballpoint-pens-click-mechanism-latch-mechanism-v3?lang=en
-https://www.youtube.com/watch?app=desktop&v=VA7UGVCpcFk&ab_channel=Coffreedom
-https://www.youtube.com/watch?v=4wRKmcWXEkw&ab_channel=Slant3D
-https://www.thingiverse.com/thing:4737545/files
-https://www.thingiverse.com/thing:2815343/files
-https://cults3d.com/en/3d-model/tool/latching-lock-for-micro-servo-sg90-9g
-https://www.printables.com/model/273742-push-latch-mechanism
-https://www.printables.com/model/567323-push-push-latch-actuator-aka-strike?lang=en
-https://cults3d.com/es/modelo-3d/herramientas/payload-release-system?srsltid=AfmBOorPBW1EGLwreJojFDi3BMSgk-mSJnxIo5zzoF-84ucnOPiiYChf
-https://cults3d.com/es/modelo-3d/variado/ratchet-and-pawl-compliant-mechanism
+* [click pen mechanism 10 mm diameter 3D print model](https://www.cgtrader.com/3d-print-models/hobby-diy/mechanical-parts/click-pen-mechanism-10-mm-diameter)
+* [Mechanical Switch Fidget Click](https://www.printables.com/model/71100-mechanical-switch-fidget-click?lang=en)
+* [Ballpoint pen's click mechanism (Latch mechanism V3)](https://www.printables.com/model/695673-ballpoint-pens-click-mechanism-latch-mechanism-v3?lang=en)
+* [DIY Push Latch Mechanism 自製反彈器機構 (DIY/3D Printing)](https://www.youtube.com/watch?app=desktop&v=VA7UGVCpcFk&ab_channel=Coffreedom)
+* [Print in Place Latch Mechanism | Design for Mass Production 3D Printing](https://www.youtube.com/watch?v=4wRKmcWXEkw&ab_channel=Slant3D)
+* [Servo Latch - Geocache Box Servo Latch](https://www.thingiverse.com/thing:4737545/files)
+* [Servo Latch by koobysnacks77](https://www.thingiverse.com/thing:2815343/files)
+* [Latching Lock for Micro Servo SG90 9G](https://cults3d.com/en/3d-model/tool/latching-lock-for-micro-servo-sg90-9g)
+* [Push Latch Mechanism](https://www.printables.com/model/273742-push-latch-mechanism)
+* [Push-Push Latch Actuator (aka Strike)](https://www.printables.com/model/567323-push-push-latch-actuator-aka-strike?lang=en)
+* [Sistema de liberación de la carga útil](https://cults3d.com/es/modelo-3d/herramientas/payload-release-system?srsltid=AfmBOorPBW1EGLwreJojFDi3BMSgk-mSJnxIo5zzoF-84ucnOPiiYChf)
+* [Mecanismo compatible con trinquete y trinquete](https://cults3d.com/es/modelo-3d/variado/ratchet-and-pawl-compliant-mechanism)
 
-# Avances modelado 3D
+# Avances montaje del robot
 
-Estuvimos varias semanas imprimiendo en 3D y testeando modelos. Ya tenemos casi todo el robot completado, nos falta el brazo. Iremos subiendo cosas del avance.
+Estuvimos varias semanas imprimiendo en 3D y testeando modelos. Ya tenemos casi todo el robot completado, nos falta el brazo.
+
+Aquí dejamos algunas fotos del proceso de impresión y prueba.
+
+![image](https://github.com/user-attachments/assets/c36af541-90c0-4aa8-b4ff-d030b4420322)
+
+Lo primero que imprimimos fue una de las piernas, como estábamos aprendiendo a configurar la impresión tardamos 1 día y 17 horas en tenerla impresa. Mientras que la segunda fue un día.
+
+![image](https://github.com/user-attachments/assets/fd8de571-bfb3-43a3-a353-c8e474951b53)
+
+![image](https://github.com/user-attachments/assets/f7eae9f1-b392-494e-aed4-0b4277b7aec4)
+
+![image](https://github.com/user-attachments/assets/9ac54c5d-209a-4632-9587-6f3da65ca32c)
+
+![image](https://github.com/user-attachments/assets/850a6a61-2224-47ed-9b77-969ffd9099dd)
+
+Para ser nuestra primera vez imprimiendo tuvimos muy pocos problemas, pero si salieron unos cuantos.
+
+![image](https://github.com/user-attachments/assets/51032610-1309-4bbd-a910-4d70fe54eb69)
+
+![image](https://github.com/user-attachments/assets/89afab13-0b59-421e-8cf0-7c1ca3f2d522)
+
+Empezar a ver piezas grandes juntas y ver que solo nos quedaba el brazo fue bastante satisfactorio.
+
+https://github.com/user-attachments/assets/b87dae3d-d6b6-42d4-8f91-a70c405ab8da
+
+https://github.com/user-attachments/assets/165a3f0f-5a6f-487e-b868-c03cfbafd427
+
+También hicimos pruebas ya con el motor montado.
+
+# Ideas para el mecanismo del brazo
+
+Este fue el mayor problema desde que planteamos el proyecto porque no encontramos nada muy parecido a nuestra idea, aun buscando inspiración en otros mecanismos o modelos. EL proceso se puede resumir en esta sucesión de modelos. Explicaremos cada uno de los problemas que nos encontramos y por qué decidimos el modelo final que tenemos (el cual ya es completamente funcional):
+
+<p align="center">
+    <img src="https://github.com/user-attachments/assets/baa83c1f-01c2-4632-9f80-702038cd442f" alt="evolucion_brazo" width="800">
+</p>
+
+Como se puede ver se empieza por el dos ya que en los primeros días del proyecto ya teníamos una idea que es lo que se intentaba mantener con los siguientes modelos, pero que fue imposible. Añadir que para los primeros modelos nos centramos en añadir todo en el hombro que es un espacio reducido y que nos produjo muchos problemas.
+
+El segundo modelo el problema que tenía era que el servo pudiera mantener toda la fuerza que generaba y que se pudiera apartar de la trayectoria del palo del puño lo suficientemente rápido como para no afectar a lo lejos que pueda llegar. Viendo estos problemas decidimos pensar en otra forma teniendo como inspiración los mecanismos de los bolígrafos.
+
+El problema del tercer modelo era precisamente querer imitar el mecanismo de los bolígrafos ya que las tintas de los bolígrafos no salen disparadas. Buscamos inspiración de las típicas "pistolas" hechas con bolígrafos, pero lo que vimos es que salía disparado con el muelle. Viendo que era un mecanismo demasiado complicado para lo que queríamos y que nos estábamos enfocando demasiado en el hombro decidimos pensar en más partes del brazo.
+
+Lo que no nos gustó del cuarto modelo es que fuera mediante algo físico que requiriera que alguien metiera y sacara un palo en vez de apretar un botón del mando y pudiera ser a distancia. Pero nos estábamos acercando ya que vimos que el antebrazo y la muñeca sí que tenían espacio suficiente para meter un servo. 
+
+![image](https://github.com/user-attachments/assets/8cb008d0-4094-4795-9e2e-73be085dcd4e)
+
+Así llegamos al quinto modelo del brazo, que casi es el final, pero nos dimos cuenta que al hacer dos "caminos" para el sobresaliente del palo del puño la parte del centro, que era la que soportaba toda la fuerza del muelle, se volvía muy endeble. De esta forma llegamos al último modelo en el que solo hay un camino, de esta forma la fuerza que hace el muelle es aguantada por toda la estructura del brazo.
+
+![image](https://github.com/user-attachments/assets/d1e31b35-7dc1-4b78-a989-71019285ce81)
+
+En esta imagen se puede apreciar el problema que comentamos de que era demasiado endeble el trozo de plástico en el que se aguantaba la fuerza del muelle.
