@@ -15,6 +15,7 @@ En esta página de la Wiki estaremos escribiendo el progreso de nuestro proyecto
 11. [Más avances sobre modelado 3D y mecanismos](#más-avances-sobre-modelado-3d-y-mecanismos)
 12. [Avances montaje del robot](#avances-montaje-del-robot)
 1. [Ideas para el mecanismo del brazo](#ideas-para-el-mecanismo-del-brazo)
+1. [Pintando el robot](#pintando-el-robot)
 
 # Introducción
 
@@ -263,3 +264,13 @@ Así llegamos al quinto modelo del brazo, que casi es el final, pero nos dimos c
 </p>
 
 En esta imagen se puede apreciar el problema que comentamos de que era demasiado endeble el trozo de plástico en el que se aguantaba la fuerza del muelle.
+
+# Pintando el robot
+
+Desde el principio teníamos pensado pintar el robot de los colores originales, para que quedase más fiel y no teníamos pensado que tardase mucho en hacerse. Casi no lo hacemos pero decidimos que merecía la pena ya que habíamos impreso todo.
+
+<p align="center">
+    <img src="https://github.com/user-attachments/assets/98406a70-581a-47c3-bd25-6f2996b6ad90" alt="idea_rueda" width="500">
+</p>
+
+Las partes más grandes se pintan con pintura en spray y para las partes más pequeñas o algunos detalles con pintura acrilica.
