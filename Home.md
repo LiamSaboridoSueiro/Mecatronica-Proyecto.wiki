@@ -211,19 +211,22 @@ Aquí dejamos algunas fotos del proceso de impresión y prueba.
 
 Lo primero que imprimimos fue una de las piernas, como estábamos aprendiendo a configurar la impresión tardamos 1 día y 17 horas en tenerla impresa. Mientras que la segunda fue un día.
 
-![image](https://github.com/user-attachments/assets/fd8de571-bfb3-43a3-a353-c8e474951b53)
+<div style="display: flex; justify-content: center; gap: 10px;">
+    <img src="https://github.com/user-attachments/assets/fd8de571-bfb3-43a3-a353-c8e474951b53" alt="carcasa ruedas" width="300">
+    <img src="https://github.com/user-attachments/assets/66eee3e4-bb2b-4dcf-a6d2-acb9644ebbf2" alt="partes decorativas" width="300">
+</div>
 
-![image](https://github.com/user-attachments/assets/f7eae9f1-b392-494e-aed4-0b4277b7aec4)
-
-![image](https://github.com/user-attachments/assets/9ac54c5d-209a-4632-9587-6f3da65ca32c)
-
-![image](https://github.com/user-attachments/assets/850a6a61-2224-47ed-9b77-969ffd9099dd)
+<div style="display: flex; justify-content: center; gap: 10px;">
+    <img src="https://github.com/user-attachments/assets/9ac54c5d-209a-4632-9587-6f3da65ca32c" alt="carcasa ruedas" width="300">
+    <img src="https://github.com/user-attachments/assets/850a6a61-2224-47ed-9b77-969ffd9099dd" alt="mala impresion ruedas" width="300">
+</div>
 
 Para ser nuestra primera vez imprimiendo tuvimos muy pocos problemas, pero si salieron unos cuantos.
 
-![image](https://github.com/user-attachments/assets/51032610-1309-4bbd-a910-4d70fe54eb69)
-
-![image](https://github.com/user-attachments/assets/89afab13-0b59-421e-8cf0-7c1ca3f2d522)
+<div style="display: flex; justify-content: center; gap: 10px;">
+    <img src="https://github.com/user-attachments/assets/51032610-1309-4bbd-a910-4d70fe54eb69" alt="pecho y cabeza" width="300">
+    <img src="https://github.com/user-attachments/assets/89afab13-0b59-421e-8cf0-7c1ca3f2d522" alt="practicamente todo el robot menos el mecanimo del brazo" width="300">
+</div>
 
 Empezar a ver piezas grandes juntas y ver que solo nos quedaba el brazo fue bastante satisfactorio.
 
@@ -249,10 +252,14 @@ El problema del tercer modelo era precisamente querer imitar el mecanismo de los
 
 Lo que no nos gustó del cuarto modelo es que fuera mediante algo físico que requiriera que alguien metiera y sacara un palo en vez de apretar un botón del mando y pudiera ser a distancia. Pero nos estábamos acercando ya que vimos que el antebrazo y la muñeca sí que tenían espacio suficiente para meter un servo. 
 
-![image](https://github.com/user-attachments/assets/8cb008d0-4094-4795-9e2e-73be085dcd4e)
+<p align="center">
+    <img src="https://github.com/user-attachments/assets/8cb008d0-4094-4795-9e2e-73be085dcd4e" alt="idea_rueda" width="500">
+</p>
 
 Así llegamos al quinto modelo del brazo, que casi es el final, pero nos dimos cuenta que al hacer dos "caminos" para el sobresaliente del palo del puño la parte del centro, que era la que soportaba toda la fuerza del muelle, se volvía muy endeble. De esta forma llegamos al último modelo en el que solo hay un camino, de esta forma la fuerza que hace el muelle es aguantada por toda la estructura del brazo.
 
-![image](https://github.com/user-attachments/assets/d1e31b35-7dc1-4b78-a989-71019285ce81)
+<p align="center">
+    <img src="https://github.com/user-attachments/assets/d1e31b35-7dc1-4b78-a989-71019285ce81" alt="idea_rueda" width="500">
+</p>
 
 En esta imagen se puede apreciar el problema que comentamos de que era demasiado endeble el trozo de plástico en el que se aguantaba la fuerza del muelle.
