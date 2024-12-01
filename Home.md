@@ -16,6 +16,7 @@ En esta página de la Wiki estaremos escribiendo el progreso de nuestro proyecto
 12. [Avances montaje del robot](#avances-montaje-del-robot)
 1. [Ideas para el mecanismo del brazo](#ideas-para-el-mecanismo-del-brazo)
 1. [Pintando el robot](#pintando-el-robot)
+1. [Servo de 180 a 360](#servo-de-180-a-360)
 
 # Introducción
 
@@ -287,3 +288,27 @@ Desde el principio teníamos pensado pintar el robot de los colores originales, 
 </p>
 
 Las partes más grandes se pintan con pintura en spray y para las partes más pequeñas o algunos detalles con pintura acrilica.
+
+Como se dijo íbamos a pintar detalles con acrílico y temrinar de pintar partes del brazo. Con ayuda hemos podido ver cómo va quedando junto todo el robot
+
+<p align="center">
+    <img src="https://github.com/user-attachments/assets/6752a0e5-5d94-4441-916c-951af6fe3e3e" alt="robot_pintado" width="500">
+</p>
+
+Los detalles más pequeños en blanco son repintados o pintados completamente de blanco y el naranja es todo acrílico
+
+# Servo de 180 a 360
+A la hora de hacer el movimiento completo del brazo nos encontramos con el problema del espacio. Un motor podría haber sido la solución más fácil por tema de potencia y ensamblaje, pero era demasiado grande. La siguiente solución fue un servo o micro servo, su problema era que solo podían girar 180º. Buscando descubrimos los servos de rotación continua, que podían dar toda la vuelta, el problema es que ya habíamos comprado un servo normal. Más tarde nos dimos cuenta que un servo normal podía convertirse en uno de rotación continua si lo abríamos y le hacíamos unas modificación, así que nos pusimos a probar. 
+
+Dimos con varios vídeos al respecto:
+* [How to Make ANY servo rotate 360° - EASY and FAST](https://www.youtube.com/watch?v=JhHSXCLsN4k&ab_channel=TroyMcMillan)
+* [MOD DE ROTACIÓN CONTINUA PARA SERVO CON CONTROL DE VELOCIDADY ROTACION](https://www.youtube.com/watch?v=4Z-j6bUJTQ8&t=171s&ab_channel=H.R.ESYSTEMS)
+* [Trucar servo de 180º a 360º rotación continua - Futaba S3003](https://www.youtube.com/watch?v=UKBdr6GrKv8&t=5s&ab_channel=Createc3D)
+
+El que más se parecía al nuestro fue el primero, así que seguí los pasos de este. Lo único que yo no tenía un controlador por lo que ideé un código (linkear código) en el que le iba poniendo por segundos las rotaciones que quería e iba ajustando el potenciómetro.
+
+El resultado final es el siguiente:
+
+https://github.com/user-attachments/assets/a0ed774e-de40-4ac9-988b-fd2af6289bc9
+
+A parte de esto, estos días hemos estado pegando piezas entre sí. La tienda a la que fuimos nos recomendó pegarlo con epoxi, así que hemos estado alternando entre pegamento de contacto, epoxi y silicona caliente. Nos faltaría juntar todo el código y probar todo el robot a la vez.
