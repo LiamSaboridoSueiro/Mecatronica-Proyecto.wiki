@@ -17,6 +17,7 @@ En esta página de la Wiki estaremos escribiendo el progreso de nuestro proyecto
 1. [Ideas para el mecanismo del brazo](#ideas-para-el-mecanismo-del-brazo)
 1. [Pintando el robot](#pintando-el-robot)
 1. [Servo de 180 a 360](#servo-de-180-a-360)
+1. [Mecanismo para acceder al interior](#mecanismo-para-acceder-al-interior)
 
 # Introducción
 
@@ -300,10 +301,15 @@ Los detalles más pequeños en blanco son repintados o pintados completamente de
 # Servo de 180 a 360
 A la hora de hacer el movimiento completo del brazo nos encontramos con el problema del espacio. Un motor podría haber sido la solución más fácil por tema de potencia y ensamblaje, pero era demasiado grande. La siguiente solución fue un servo o micro servo, su problema era que solo podían girar 180º. Buscando descubrimos los servos de rotación continua, que podían dar toda la vuelta, el problema es que ya habíamos comprado un servo normal. Más tarde nos dimos cuenta que un servo normal podía convertirse en uno de rotación continua si lo abríamos y le hacíamos unas modificación, así que nos pusimos a probar. 
 
-Dimos con varios vídeos al respecto:
+Dimos con varios vídeos y páginas al respecto:
 * [How to Make ANY servo rotate 360° - EASY and FAST](https://www.youtube.com/watch?v=JhHSXCLsN4k&ab_channel=TroyMcMillan)
 * [MOD DE ROTACIÓN CONTINUA PARA SERVO CON CONTROL DE VELOCIDADY ROTACION](https://www.youtube.com/watch?v=4Z-j6bUJTQ8&t=171s&ab_channel=H.R.ESYSTEMS)
 * [Trucar servo de 180º a 360º rotación continua - Futaba S3003](https://www.youtube.com/watch?v=UKBdr6GrKv8&t=5s&ab_channel=Createc3D)
+* [One and Multiple Servo Motor Control with ESP32 - No More Servo Jitter!](https://www.youtube.com/watch?v=U9ZYHRlxTvs&t=33s&ab_channel=Maker101)
+* [Tower Pro MG996R Servo](https://www.youtube.com/watch?v=diHYaLvZJBM&ab_channel=Cyber_One)
+* [A Step-by-Step Guide To Control 360-degree Servo Motor Using ESP32](https://www.makerguides.com/control-360-degree-servo-motor-using-esp32/)
+* [ESP32 - MGR996R](https://esp32io.com/tutorials/esp32-mg996r)
+* [POLOLU-2149.pdf](https://www.tme.eu/Document/8953dc44a9a8f0644a8e556e147735e2/POLOLU-2149.pdf)
 
 El que más se parecía al nuestro fue el primero, así que seguí los pasos de este. Lo único que yo no tenía un controlador por lo que ideé un código (linkear código) en el que le iba poniendo por segundos las rotaciones que quería e iba ajustando el potenciómetro.
 
@@ -312,3 +318,28 @@ El resultado final es el siguiente:
 https://github.com/user-attachments/assets/a0ed774e-de40-4ac9-988b-fd2af6289bc9
 
 A parte de esto, estos días hemos estado pegando piezas entre sí. La tienda a la que fuimos nos recomendó pegarlo con epoxi, así que hemos estado alternando entre pegamento de contacto, epoxi y silicona caliente. Nos faltaría juntar todo el código y probar todo el robot a la vez.
+
+Debido a las dificultades que hemos tenido para ajustar el potenciómetro del servo, hemos comprado uno de 360. Aún así nos ha dado problemas debido a lo sensible que es el potenciómetro, al mínimo golpe fuerte se descalibra. Por esto no estamos seguros de poder enseñar el movimiento del brazo.
+
+# Mecanismo para acceder al interior
+
+Una vez estábamos empezando a cerrar el cuerpo volvimos a pensar en cómo colocar todo y en cómo accederíamos a los componentes del interior por si necesitamso cambiar cosas.
+
+El primer problema del espacio lo solucionamos metiendo las baterías (portable como normal) en el interior de las piernas, haciendo las piernas extraíbles para poder cargarlas. De esta forma ganábamos muchísimo espacio en el interior del cuerpo.
+
+Para poder acceder a la parte de la placa y demás decidimos hacer que la tapa que va encima del pecho se pueda abrir con una bisagra, así podemos toquetear por dentro sin tener que dejar el pecho abierto (es un problema por los hombros). Para el diseño final, podemos hacer que se abra el pecho si le hacemos un hueco a uno de los lados del pecho, como aparece en el modelo original. También deberíamos hacer todos los huecos bien para colocar las cosas dentro. Otra idea que nos gustaría hacer próximamente sería añadir servos también a la parte del pecho y la cintura para poder apuntar teniendo en cuenta esos movimientos.
+
+El diseño actual es este:
+
+<div style="display: flex; justify-content: center; gap: 10px;">
+    <img src="https://github.com/user-attachments/assets/2452c7e1-5c4d-4ee4-8b9a-a3071c462dad" alt="pruebas del destrozo 1" width="300">
+    <img src="https://github.com/user-attachments/assets/66807b61-ae76-41f8-8053-e52d41a03dab" alt="pruebas del destrozo 2" width="300">
+</div>
+
+Las ideas son las siguientes:
+
+<p align="center">
+    <img src="https://github.com/user-attachments/assets/059f2dda-c514-4d1f-8dbb-73337fc8ffde" alt="ideas para robot" width="500">
+</p>
+
+A parte de lo de la bisagra tendríamos que añadir una tapa dónde se apoyen las baterías.
