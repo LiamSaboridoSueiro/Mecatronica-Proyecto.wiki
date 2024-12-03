@@ -281,6 +281,10 @@ https://github.com/user-attachments/assets/4fcbcc78-40a0-4438-a755-6147a35970b9
 
 Este video fue antes de añadir grasa (que tenía por casa para mecanismos) a la parte del brazo donde se aguantaba la pestaña del palo del brazo y a las ruedas, de esta forma el pla no se desgasta tan rápido y va mucho más fluido.
 
+A parte de esto los engranajes que hemos usado son los siguientes:
+* [Parametrisches Kegelrad-Paar / Parametric Pair of Bevel Gears by janssen86](https://www.thingiverse.com/thing:1588376)
+* [Automotive Differential with Hypoid Gearing, Motorized Model by otvinta3d](https://www.thingiverse.com/thing:2116304)
+
 # Pintando el robot
 
 Desde el principio teníamos pensado pintar el robot de los colores originales, para que quedase más fiel y no teníamos pensado que tardase mucho en hacerse. Casi no lo hacemos pero decidimos que merecía la pena ya que habíamos impreso todo.
