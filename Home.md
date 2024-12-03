@@ -18,6 +18,7 @@ En esta página de la Wiki estaremos escribiendo el progreso de nuestro proyecto
 1. [Pintando el robot](#pintando-el-robot)
 1. [Servo de 180 a 360](#servo-de-180-a-360)
 1. [Mecanismo para acceder al interior](#mecanismo-para-acceder-al-interior)
+1. [Ultimos avances antes de la presentacion](#ultimos-avances-antes-de-la-presentacion)
 
 # Introducción
 
@@ -343,3 +344,17 @@ Las ideas son las siguientes:
 </p>
 
 A parte de lo de la bisagra tendríamos que añadir una tapa dónde se apoyen las baterías.
+
+# Ultimos avances antes de la presentacion
+
+Ya conseguimos que el servo comprado funcionase perfectamente, el problema es que no tuvimos en cuenta que al ser un servo más grande que le inicialmente pensado necesitaríamos una batería. Por lo que al final nos hemos tenido que resignar a dejar el brazo fijo, y por esto mismo podemos simplemente apoyar el brazo en el engranaje que hemos hecho. De todos modos el código que hemos hecho para calibrarlo y para que funcione hacia adelante y atrás es completamente funcional. Aun así hemos dejado el mecanismo de la cabeza por si acaso en un futuro hacemos más cosas.
+
+A parte de esto le hemos añadido un switch a la batería de 12v (son un poquillo más porque son 3.3 * 4 más o menos) para no tener que andar tapando los cables de la batería por si causaban chispas. También hemos reforzado la soldadura de las mismas.
+
+Estos son los videos finales del robot:
+
+https://github.com/user-attachments/assets/cd0b8e70-e178-4336-b036-f92e3e24208e
+
+https://github.com/user-attachments/assets/74963e08-1285-4aae-b570-7c4b17dc9a58
+
+https://github.com/user-attachments/assets/4dc3d6c1-b06a-4b80-8868-072dac8a94a4
