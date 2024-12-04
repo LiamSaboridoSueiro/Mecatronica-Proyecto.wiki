@@ -56,3 +56,26 @@ Este video fue antes de añadir grasa (que tenía por casa para mecanismos) a la
 A parte de esto los engranajes que hemos usado son los siguientes:
 * [Parametrisches Kegelrad-Paar / Parametric Pair of Bevel Gears by janssen86](https://www.thingiverse.com/thing:1588376)
 * [Automotive Differential with Hypoid Gearing, Motorized Model by otvinta3d](https://www.thingiverse.com/thing:2116304)
+
+# Servo de 180 a 360
+A la hora de hacer el movimiento completo del brazo nos encontramos con el problema del espacio. Un motor podría haber sido la solución más fácil por tema de potencia y ensamblaje, pero era demasiado grande. La siguiente solución fue un servo o micro servo, su problema era que solo podían girar 180º. Buscando descubrimos los servos de rotación continua, que podían dar toda la vuelta, el problema es que ya habíamos comprado un servo normal. Más tarde nos dimos cuenta que un servo normal podía convertirse en uno de rotación continua si lo abríamos y le hacíamos unas modificación, así que nos pusimos a probar. 
+
+Dimos con varios vídeos y páginas al respecto:
+* [How to Make ANY servo rotate 360° - EASY and FAST](https://www.youtube.com/watch?v=JhHSXCLsN4k&ab_channel=TroyMcMillan)
+* [MOD DE ROTACIÓN CONTINUA PARA SERVO CON CONTROL DE VELOCIDADY ROTACION](https://www.youtube.com/watch?v=4Z-j6bUJTQ8&t=171s&ab_channel=H.R.ESYSTEMS)
+* [Trucar servo de 180º a 360º rotación continua - Futaba S3003](https://www.youtube.com/watch?v=UKBdr6GrKv8&t=5s&ab_channel=Createc3D)
+* [One and Multiple Servo Motor Control with ESP32 - No More Servo Jitter!](https://www.youtube.com/watch?v=U9ZYHRlxTvs&t=33s&ab_channel=Maker101)
+* [Tower Pro MG996R Servo](https://www.youtube.com/watch?v=diHYaLvZJBM&ab_channel=Cyber_One)
+* [A Step-by-Step Guide To Control 360-degree Servo Motor Using ESP32](https://www.makerguides.com/control-360-degree-servo-motor-using-esp32/)
+* [ESP32 - MGR996R](https://esp32io.com/tutorials/esp32-mg996r)
+* [POLOLU-2149.pdf](https://www.tme.eu/Document/8953dc44a9a8f0644a8e556e147735e2/POLOLU-2149.pdf)
+
+El que más se parecía al nuestro fue el primero, así que seguí los pasos de este. Lo único que yo no tenía un controlador por lo que ideé un código (linkear código) en el que le iba poniendo por segundos las rotaciones que quería e iba ajustando el potenciómetro.
+
+El resultado final es el siguiente:
+
+https://github.com/user-attachments/assets/a0ed774e-de40-4ac9-988b-fd2af6289bc9
+
+A parte de esto, estos días hemos estado pegando piezas entre sí. La tienda a la que fuimos nos recomendó pegarlo con epoxi, así que hemos estado alternando entre pegamento de contacto, epoxi y silicona caliente. Nos faltaría juntar todo el código y probar todo el robot a la vez.
+
+Debido a las dificultades que hemos tenido para ajustar el potenciómetro del servo, hemos comprado uno de 360. Aún así nos ha dado problemas debido a lo sensible que es el potenciómetro, al mínimo golpe fuerte se descalibra. Por esto no estamos seguros de poder enseñar el movimiento del brazo.
